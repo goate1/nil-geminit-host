@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WW eval | Pitch Deck</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://unpkg.com/lucide@latest"></script>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+            body { font-family: 'Inter', sans-serif; background-color: #050505; color: white; overflow: hidden; }
+            .glow { box-shadow: 0 0 20px rgba(16, 185, 129, 0.2); }
+            .gradient-text { background: linear-gradient(90deg, #10b981, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+            .slide { display: none; height: 100vh; animation: fadeIn 0.5s ease-out; }
+            .active { display: flex; }
+            @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        </style>
+    </head>
+    <body>
+        <nav class="fixed top-0 w-full p-6 flex justify-between items-center z-50">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-emerald-500 rounded flex items-center justify-center font-bold text-black">WW</div>
+                <span class="font-bold tracking-tighter text-xl">eval</span>
+            </div>
+            <div class="flex gap-4">
+                <button onclick="prevSlide()" class="p-2 hover:bg-white/10 rounded-full transition"><i data-lucide="chevron-left"></i></button>
+                <button onclick="nextSlide()" class="p-2 hover:bg-white/10 rounded-full transition"><i data-lucide="chevron-right"></i></button>
+            </div>
+        </nav>
+        <section id="slide-1" class="slide active flex-col items-center justify-center px-10">
+            <div class="text-center max-w-4xl">
+                <h1 class="text-7xl font-extrabold mb-4 tracking-tight">The Gold Standard for <span class="gradient-text">NIL Valuation</span></h1>
+                <p class="text-xl text-gray-400 mb-12">Empowering Collegiate Programs with Data-Driven Recruitment Intelligence.</p>
+                <div class="bg-zinc-900 border border-emerald-500/30 p-8 rounded-2xl glow relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-20"><i data-lucide="trending-up" class="w-24 h-24 text-emerald-500"></i></div>
+                    <div class="text-left">
+                        <p class="text-xs uppercase tracking-widest text-emerald-500 font-bold mb-2">WW eval // Pulse v2.0</p>
+                        <div class="text-5xl font-mono font-bold">$1,240,500</div>
+                        <p class="text-sm text-gray-500 mt-2">Current Market Value Projection (Player ID: #8821)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="slide-2" class="slide flex-col items-center justify-center px-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-6xl">
+                <div>
+                    <h2 class="text-5xl font-bold mb-6">The NIL <span class="text-red-500">Wild West</span></h2>
+                    <p class="text-gray-400 text-lg">Athletic Directors are flying blind in a $1B+ industry.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-zinc-900 p-6 rounded-xl border-l-4 border-red-500">
+                        <h3 class="font-bold text-xl mb-2">Data Fragmentation</h3>
+                        <p class="text-gray-400">Social metrics and on-field stats live in silos.</p>
+                    </div>
+                    <div class="bg-zinc-900 p-6 rounded-xl border-l-4 border-red-500">
+                        <h3 class="font-bold text-xl mb-2">Budget Uncertainty</h3>
+                        <p class="text-gray-400">Schools can't track $15M+ spends efficiently.</p>
+                    </div>
+                    <div class="bg-zinc-900 p-6 rounded-xl border-l-4 border-red-500">
+                        <h3 class="font-bold text-xl mb-2">Valuation Guesswork</h3>
+                        <p class="text-gray-400">Lack of a unified formula for ROI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="slide-3" class="slide flex-col items-center justify-center px-10">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl font-bold mb-4">A Precision <span class="text-emerald-500">Valuation Engine</span></h2>
+                <p class="text-gray-400">Replacing gut feelings with cold, hard data.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl">
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-white/5 hover:border-emerald-500/50 transition">
+                    <i data-lucide="bar-chart-3" class="text-emerald-500 mb-4 h-12 w-12"></i>
+                    <h3 class="text-xl font-bold mb-2">Multi-Factor Analysis</h3>
+                    <p class="text-gray-400 text-sm">Social engagement + On-field stats + Star ratings.</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-white/5 hover:border-emerald-500/50 transition">
+                    <i data-lucide="dollar-sign" class="text-emerald-500 mb-4 h-12 w-12"></i>
+                    <h3 class="text-xl font-bold mb-2">Revenue Projections</h3>
+                    <p class="text-gray-400 text-sm">Real-time lift estimates for merch and tickets.</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-white/5 hover:border-emerald-500/50 transition">
+                    <i data-lucide="layers" class="text-emerald-500 mb-4 h-12 w-12"></i>
+                    <h3 class="text-xl font-bold mb-2">College Ecosystems</h3>
+                    <p class="text-gray-400 text-sm">Dedicated portals for Alabama, Ohio St, etc.</p>
+                </div>
+            </div>
+        </section>
+        <section id="slide-4" class="slide flex-col items-center justify-center px-10">
+            <div class="max-w-4xl w-full">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-10 w-10 bg-blue-600 rounded-full flex items-center justify-center"><i data-lucide="sparkles" class="text-white h-6 w-6"></i></div>
+                    <h2 class="text-4xl font-bold">AI Scouting Analyst</h2>
+                </div>
+                <div class="bg-zinc-900 border border-blue-500/30 rounded-2xl p-8 shadow-2xl">
+                    <div class="flex items-center gap-2 mb-4 text-blue-400 font-mono text-sm">
+                        <span class="animate-pulse">●</span> ANALYZING PROSPECT_ID: HS_QB_2026
+                    </div>
+                    <div class="space-y-4 text-gray-300 leading-relaxed">
+                        <p>"Based on the 42% surge in TikTok engagement following the state championships and a 4.2 GPA, this prospect's <b>Social Equity Score</b> outperforms 92% of the SEC average. WW eval recommends a base NIL valuation of $450k with a 15% escalator for jersey sales."</p>
+                        <div class="h-1 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-blue-500 w-3/4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="fixed bottom-0 w-full p-8 flex justify-between items-center text-xs text-gray-500">
+            <div>WW EVAL // PITCH DECK 2026</div>
+            <div id="slide-indicator">1 / 4</div>
+        </footer>
+        <script>
+            lucide.createIcons();
+            let currentSlide = 1;
+            const totalSlides = 4;
+            function updateSlides() {
+                document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
+                document.getElementById(`slide-${currentSlide}`).classList.add('active');
+                document.getElementById('slide-indicator').innerText = `${currentSlide} / ${totalSlides}`;
+            }
+            function nextSlide() {
+                if (currentSlide < totalSlides) {
+                    currentSlide++;
+                    updateSlides();
+                }
+            }
+            function prevSlide() {
+                if (currentSlide > 1) {
+                    currentSlide--;
+                    updateSlides();
+                }
+            }
+            document.addEventListener('keydown', (e) => {
+                if (e.key === "ArrowRight" || e.key === " ") nextSlide();
+                if (e.key === "ArrowLeft") prevSlide();
+            });
+        </script>
+    </body>
+    </html>
+    
